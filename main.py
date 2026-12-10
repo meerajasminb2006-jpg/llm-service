@@ -1,7 +1,8 @@
 import os, time, json, hashlib, httpx
+from datetime import date as Date
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import StreamingResponse
-from pydantic import BaseModel
+from pydantic import BaseModel, ValidationError
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -79,6 +80,12 @@ class ExtractReq(BaseModel):
     text: str
 
 
+class Payment(BaseModel):
+    name: str | None = None
+    amount: float | None = None
+    date: Date | None = None
+
+
 @app.get("/")
 def home():
     return {"status": "running"}
@@ -103,19 +110,23 @@ def chat(req: ChatReq):
 
 @app.post("/extract")
 def extract(req: ExtractReq):
-    key = make_key("extract", req.text)
+    today = Date.today().isoformat()
+    key = make_key("extract", today, req.text)
     if key in cache:
         return cache[key]
     prompt = (
-        "Extract name, amount (number) and date from this text. "
-        'Reply with ONLY valid JSON like {"name":"","amount":0,"date":""}. '
+        f"Today's date is {today}. "
+        "Extract name, amount (number) and date (YYYY-MM-DD) from this text. "
+        "Use null for anything the text does not say. "
+        'Reply with ONLY valid JSON like {"name":null,"amount":null,"date":null}. '
         f"Text: {req.text}"
     )
     text, model, secs = call_llm([{"role": "user", "content": prompt}])
     text = text.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
     try:
         data = json.loads(text)
-    except Exception:
-        raise HTTPException(422, "Model did not return valid JSON")
+        data = Payment(**data).model_dump(mode="json")
+    except (ValidationError, ValueError, TypeError) as e:
+        raise HTTPException(422, f"Invalid data: {str(e)[:150]}")
     cache[key] = data
     return data
