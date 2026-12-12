@@ -130,3 +130,6 @@ def extract(req: ExtractReq):
         raise HTTPException(422, f"Invalid data: {str(e)[:150]}")
     cache[key] = data
     return data
+
+from rag import register
+register(app, call_llm, cache)
