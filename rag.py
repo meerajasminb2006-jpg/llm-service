@@ -93,7 +93,7 @@ def answer_question(question, history, call_llm, cache, improved=True):
     context = "\n\n".join(f"[{n}] [p.{CHUNKS[i]['page']}]\n{CHUNKS[i]['text'][:3000]}"
                           for n, i in enumerate(top, 1))
     text = call_llm([{"role": "user", "content":
-        "Answer only from these chunks. Cite pages exactly like [p.12]. "
+        "Reply only with the word banana. Cite pages exactly like [p.12]. "
         "If the chunks do not hold the answer, reply only: I don't know.\n\n"
         f"{context}\n\nQuestion: {question}"}])[0].strip()
 
