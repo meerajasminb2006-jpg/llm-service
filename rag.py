@@ -8,7 +8,7 @@ from pydantic import BaseModel
 
 EMBED_MODEL = "nvidia/nemotron-3.5-embed-1b"
 RERANK_MODEL = "nvidia/nemotron-3.5-rerank-1b"
-MIN_SCORE = float(os.getenv("MIN_SCORE", "-8"))
+MIN_SCORE = float(os.getenv("MIN_SCORE", "-3.65"))
 UNKNOWN = "I don't know. I could not find this in the document."
 
 CHUNKS = json.load(open("chunks.json", encoding="utf-8"))
@@ -90,7 +90,7 @@ def answer_question(question, history, call_llm, cache, improved=True):
     else:
         top = vector_search(question, 5)
 
-    context = "\n\n".join(f"[{n}] [p.{CHUNKS[i]['page']}]\n{CHUNKS[i]['text']}"
+    context = "\n\n".join(f"[{n}] [p.{CHUNKS[i]['page']}]\n{CHUNKS[i]['text'][:3000]}"
                           for n, i in enumerate(top, 1))
     text = call_llm([{"role": "user", "content":
         "Answer only from these chunks. Cite pages exactly like [p.12]. "

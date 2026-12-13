@@ -17,7 +17,7 @@ PROVIDERS = [
      "model": "openai/gpt-oss-20b"},
     {"name": "nvidia", "key": os.getenv("NVIDIA_API_KEY"),
      "url": "https://integrate.api.nvidia.com/v1/chat/completions",
-     "model": "meta/llama-3.1-70b-instruct"},
+     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"},
 ]
 
 ACTIVE = [p for p in PROVIDERS if p["key"]]
@@ -38,7 +38,7 @@ def call_llm(messages):
                 p["url"],
                 headers={"Authorization": f"Bearer {p['key']}"},
                 json={"model": p["model"], "messages": messages},
-                timeout=20,
+                timeout=90,
             )
             r.raise_for_status()
             text = r.json()["choices"][0]["message"]["content"]

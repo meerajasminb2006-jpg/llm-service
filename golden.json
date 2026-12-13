@@ -1,0 +1,182 @@
+[
+ {
+  "question": "In which city is Velammal College of Engineering and Technology located?",
+  "expected": "Madurai",
+  "page": 1,
+  "type": "text"
+ },
+ {
+  "question": "Which regulation year does the B.E. CSE syllabus follow?",
+  "expected": "R-2021",
+  "page": 1,
+  "type": "text"
+ },
+ {
+  "question": "How long is the mandatory induction programme?",
+  "expected": "2 weeks",
+  "page": 15,
+  "type": "text"
+ },
+ {
+  "question": "Which organisation introduced the induction programme?",
+  "expected": "AICTE",
+  "page": 15,
+  "type": "text"
+ },
+ {
+  "question": "In the induction programme, how many students are in each small discussion group?",
+  "expected": "About 20",
+  "page": 16,
+  "type": "text"
+ },
+ {
+  "question": "What does literary activity in the induction programme include?",
+  "expected": "Reading, writing and possibly debating or enacting a play",
+  "page": 16,
+  "type": "text"
+ },
+ {
+  "question": "What is the course code of Professional English - I?",
+  "expected": "21EN101",
+  "page": 17,
+  "type": "text"
+ },
+ {
+  "question": "How many periods is Unit I of Professional English - I?",
+  "expected": "12",
+  "page": 17,
+  "type": "text"
+ },
+ {
+  "question": "What is the total number of periods for Professional English - I?",
+  "expected": "60",
+  "page": 18,
+  "type": "text"
+ },
+ {
+  "question": "Which unit of Professional English - I is called Expressions?",
+  "expected": "Unit V",
+  "page": 18,
+  "type": "text"
+ },
+ {
+  "question": "Name the joints practised in wood work.",
+  "expected": "T-Joint, Cross lap and Dovetail joint",
+  "page": 39,
+  "type": "text"
+ },
+ {
+  "question": "Which welding joints are made using arc welding?",
+  "expected": "Butt, Lap and Tee joints",
+  "page": 39,
+  "type": "text"
+ },
+ {
+  "question": "How many credits does 21MA101 Matrices and Calculus have?",
+  "expected": "4",
+  "page": 3,
+  "type": "table"
+ },
+ {
+  "question": "What is the total number of credits in Semester II?",
+  "expected": "25",
+  "page": 4,
+  "type": "table"
+ },
+ {
+  "question": "What is the course code of Data Structures?",
+  "expected": "21CS202",
+  "page": 5,
+  "type": "table"
+ },
+ {
+  "question": "What is the course code of Operating Systems?",
+  "expected": "21CS208",
+  "page": 6,
+  "type": "table"
+ },
+ {
+  "question": "How many credits does Project Work-II have?",
+  "expected": "10",
+  "page": 8,
+  "type": "table"
+ },
+ {
+  "question": "What is the total number of credits for the whole B.E. CSE programme?",
+  "expected": "162",
+  "page": 9,
+  "type": "table"
+ },
+ {
+  "question": "What is the vision of VCET?",
+  "expected": "To emerge and sustain as a center of excellence for technical and managerial education upholding social values",
+  "page": 2,
+  "type": "scan"
+ },
+ {
+  "question": "What is the vision of the CSE department?",
+  "expected": "To become a Center of Excellence in the field of Computer Science and Engineering upholding social values",
+  "page": 2,
+  "type": "scan"
+ },
+ {
+  "question": "What is the first golden goal of VET?",
+  "expected": "Regularity and Punctuality",
+  "page": 2,
+  "type": "scan"
+ },
+ {
+  "question": "What is the seventh golden goal of VET?",
+  "expected": "Good Health and Food Habits",
+  "page": 2,
+  "type": "scan"
+ },
+ {
+  "question": "According to the institute mission, what kind of education is imparted?",
+  "expected": "Comprehensive, innovative and value-based education",
+  "page": 2,
+  "type": "scan"
+ },
+ {
+  "question": "What does the CSE department mission say about faculty?",
+  "expected": "Heightening faculty knowledge in recent trends through continuous development programs",
+  "page": 2,
+  "type": "scan"
+ },
+ {
+  "question": "What is the annual tuition fee for B.E. CSE?",
+  "expected": "I don't know",
+  "page": null,
+  "type": "unanswerable"
+ },
+ {
+  "question": "Who is the current principal of the college?",
+  "expected": "I don't know",
+  "page": null,
+  "type": "unanswerable"
+ },
+ {
+  "question": "What was last year's placement percentage?",
+  "expected": "I don't know",
+  "page": null,
+  "type": "unanswerable"
+ },
+ {
+  "question": "How much is the hostel fee per month?",
+  "expected": "I don't know",
+  "page": null,
+  "type": "unanswerable"
+ },
+ {
+  "question": "What are the college bus timings?",
+  "expected": "I don't know",
+  "page": null,
+  "type": "unanswerable"
+ },
+ {
+  "question": "What is the cut-off mark for CSE admission?",
+  "expected": "I don't know",
+  "page": null,
+  "type": "unanswerable"
+ }
+]
